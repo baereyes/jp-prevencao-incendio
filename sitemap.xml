@@ -1,38 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jpincendios.com.br/</loc>
+    <loc>https://www.jpincendios.com.br/</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jpincendios.com.br/ppci/</loc>
+    <loc>https://www.jpincendios.com.br/ppci/</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpincendios.com.br/alvara-bombeiros/</loc>
+    <loc>https://www.jpincendios.com.br/alvara-bombeiros/</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpincendios.com.br/treinamentos/</loc>
+    <loc>https://www.jpincendios.com.br/treinamentos/</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpincendios.com.br/extintores/</loc>
+    <loc>https://www.jpincendios.com.br/extintores/</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpincendios.com.br/laudos-eletricos/</loc>
+    <loc>https://www.jpincendios.com.br/laudos-eletricos/</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jpincendios.com.br/pmoc/</loc>
+    <loc>https://www.jpincendios.com.br/pmoc/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.jpincendios.com.br/brigada-de-incendio/</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.8</priority>
   </url>
