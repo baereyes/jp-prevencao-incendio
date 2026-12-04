@@ -318,6 +318,13 @@
     if (!a || !/^(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)$/i.test(a.hostname)) return;
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: "whatsapp_click", link_url: a.href, link_text: (a.textContent || "").trim().slice(0, 80) });
+    /* Contagem sem cookie (04/12/2026): avisa o contador que houve 1 clique, com a pagina e o servico.
+       Nao leva cookie, nome, telefone nem IP gravado. O link do WhatsApp abre normalmente, sem esperar. */
+    try {
+      var p = location.pathname || "/";
+      var s = (p.split("/")[1] || "inicio").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 40) || "inicio";
+      if (navigator.sendBeacon) navigator.sendBeacon("https://medir.45.13.233.25.sslip.io/jp/clique", JSON.stringify({ s: s, p: p.slice(0, 100) }));
+    } catch (e) {}
   });
 
   /* ---------- Ano no rodapé ---------- */
