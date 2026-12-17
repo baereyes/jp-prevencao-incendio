@@ -592,3 +592,8 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.15; margin: 0; fo
 .lp-faq p{margin:10px 0 0;line-height:1.7}
 .lp-cta{margin-top:32px}
 @media (max-width:820px){.lp-grid{grid-template-columns:1fr}.lp-hero{padding:120px 0 56px}}
+
+/* ---- Confianca e banner (AYNA-399) ---- */
+.lp-empresa{margin-top:10px;font-size:.92rem;opacity:.8}
+.cookie a{text-decoration:underline}
+@media (max-width:640px){.cookie{bottom:96px}}
